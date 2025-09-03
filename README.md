@@ -7,7 +7,7 @@ It performs basic arithmetic operations and has a clean, responsive UI.
 
 ## 🔹 Features
 - Addition, subtraction, multiplication, division  
-- Clear (C) and backspace (⌫) buttons  
+- Clear (C) button  
 - Responsive layout for desktop and mobile  
 - Uses JavaScript `eval()` for expression evaluation (basic version)  
 
