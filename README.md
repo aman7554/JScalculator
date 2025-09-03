@@ -20,6 +20,6 @@ It performs basic arithmetic operations and has a clean, responsive UI.
 ---
 
 ## 🔹 Screenshot
-![Calculator Screenshot](Screenshot 2025-09-03 214424.png)
+![Calculator Screenshot](https://github.com/aman7554/JScalculator/blob/main/Screenshot%202025-09-03%20214424.png)
 
 ---
